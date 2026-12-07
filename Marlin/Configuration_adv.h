@@ -4689,7 +4689,7 @@
    * Requires a board that defines WIFI_RESET_PIN and WIFI_IO1_PIN, and
    * SDSUPPORT for file transfers.
    */
-  //#define MKS_WIFI_MODULE
+  #define MKS_WIFI_MODULE
 
   #if ENABLED(MKS_WIFI_MODULE)
     /**
